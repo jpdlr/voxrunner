@@ -1,0 +1,17 @@
+[
+  {
+    "id": "dev",
+    "phrases": ["start dev server", "run local api", "launch development"],
+    "command": "npm run dev"
+  },
+  {
+    "id": "tests",
+    "phrases": ["run tests", "execute test suite", "check unit tests"],
+    "command": "npm test"
+  },
+  {
+    "id": "build",
+    "phrases": ["build project", "create production build"],
+    "command": "npm run build"
+  }
+]
